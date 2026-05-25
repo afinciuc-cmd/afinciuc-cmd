@@ -1,19 +1,18 @@
 <!--
   ✦ Profile README for github.com/afinciuc-cmd
-  This file lives in the repo afinciuc-cmd/afinciuc-cmd.
-  GitHub renders it automatically on the profile page because the repo
-  name matches the username and the repo is public.
+  Renders on the profile because the repo afinciuc-cmd/afinciuc-cmd
+  is public and named identically to the username.
 -->
 
 <!-- ─────────────────────────────  HEADER  ───────────────────────────── -->
 
 <a href="https://github.com/afinciuc-cmd">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=240&section=header&text=afinciuc-cmd&fontSize=72&fontAlignY=38&fontColor=ffffff&desc=building%20%E2%80%A2%20learning%20%E2%80%A2%20shipping&descAlignY=60&descSize=18&animation=fadeIn" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=240&section=header&text=afinciuc-cmd&fontSize=72&fontAlignY=38&fontColor=ffffff&desc=founder%20%E2%80%A2%20transaf%20logistics%20%2B%20tafi%20solutions&descAlignY=60&descSize=18&animation=fadeIn" />
 </a>
 
 <p align="center">
   <a href="https://github.com/afinciuc-cmd">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=00D9FF&center=true&vCenter=true&width=720&lines=Curious+by+default;Code+is+how+I+think+out+loud;Small+tools+%E2%80%A2+sharp+edges+%E2%80%A2+ship+often;Open+to+collaborating+%F0%9F%9A%80" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=00D9FF&center=true&vCenter=true&width=820&lines=I+run+a+freight+company+%E2%80%94+and+the+studio+that+builds+its+software;Logistics+by+day+%E2%80%A2+systems+by+night;Moldova+%E2%86%92+EU+operations;Craft+over+compromise+%F0%9F%9A%9B" />
   </a>
 </p>
 
@@ -27,15 +26,73 @@
 
 ## 👋 hey
 
-Welcome to my corner of GitHub. I build small, sharp tools and ship them when they're good enough to be useful. The place is still under construction — pull up a chair.
+I'm Adrian — based in Moldova, working across logistics and software. I run two businesses that feed each other: one moves freight, the other builds the systems that make moving freight not feel like 1997.
+
+<!-- ─────────────────────────────  COMPANIES  ───────────────────────────── -->
+
+## 🏢 What I'm building
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🚛 <a href="https://transaflogistics.com">TransAF Logistics</a></h3>
+      <p>Freight & transport. EU operations, based in Moldova.</p>
+      <p>The company on the road — trucks, drivers, paperwork, the works.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>💻 <a href="https://tafisolutions.com">Tafi Solutions</a></h3>
+      <p>A boutique software studio. Automations, AI copilots, integrations, web & mobile apps.</p>
+      <p><em>"Software that actually works."</em></p>
+    </td>
+  </tr>
+</table>
+
+<p>
+  → All of our work lives at <a href="https://github.com/Tafi-Solutions"><b>github.com/Tafi-Solutions</b></a>.
+</p>
+
+<!-- ─────────────────────────────  FEATURED WORK  ───────────────────────────── -->
+
+## ✨ A few things we've shipped
+
+<table>
+  <tr>
+    <td valign="top">
+      <a href="https://github.com/Tafi-Solutions/tafiLex">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Tafi-Solutions&repo=tafiLex&hide_border=true&title_color=00d9ff&icon_color=00d9ff&text_color=c9d1d9&bg_color=0d1117" />
+      </a>
+    </td>
+    <td valign="top">
+      <a href="https://github.com/Tafi-Solutions/transafgrup-freight">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Tafi-Solutions&repo=transafgrup-freight&hide_border=true&title_color=00d9ff&icon_color=00d9ff&text_color=c9d1d9&bg_color=0d1117" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <a href="https://github.com/Tafi-Solutions/tafi-b2b">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Tafi-Solutions&repo=tafi-b2b&hide_border=true&title_color=00d9ff&icon_color=00d9ff&text_color=c9d1d9&bg_color=0d1117" />
+      </a>
+    </td>
+    <td valign="top">
+      <a href="https://github.com/Tafi-Solutions/driver-app">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Tafi-Solutions&repo=driver-app&hide_border=true&title_color=00d9ff&icon_color=00d9ff&text_color=c9d1d9&bg_color=0d1117" />
+      </a>
+    </td>
+  </tr>
+</table>
+
+<sub><em>EU compliance · freight exchange · Moldova B2B intelligence · the driver app that runs in our trucks.</em></sub>
 
 <!-- ─────────────────────────────  STACK  ───────────────────────────── -->
 
 ## 🧰 Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=ts,js,py,go,react,nextjs,nodejs,tailwind,postgres,docker,aws,vercel,supabase,bash,figma,vscode&perline=10" />
+  <img src="https://skillicons.dev/icons?i=go,ts,dart,swift,flutter,react,nextjs,nodejs,postgres,docker,aws,supabase,tailwind,figma,vscode,github&perline=8" />
 </p>
+
+<p><em>Mostly Go on the backend, Flutter & Swift on mobile, Next.js + TypeScript on the web.</em></p>
 
 <!-- ─────────────────────────────  STATS  ───────────────────────────── -->
 
@@ -76,12 +133,16 @@ Welcome to my corner of GitHub. I build small, sharp tools and ship them when th
   <a href="mailto:tafisolutions@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-  <a href="https://github.com/afinciuc-cmd">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <a href="https://tafisolutions.com">
+    <img src="https://img.shields.io/badge/Tafi%20Solutions-00D9FF?style=for-the-badge&logo=safari&logoColor=white" />
+  </a>
+  <a href="https://transaflogistics.com">
+    <img src="https://img.shields.io/badge/TransAF%20Logistics-FF6B35?style=for-the-badge" />
+  </a>
+  <a href="https://github.com/Tafi-Solutions">
+    <img src="https://img.shields.io/badge/Tafi%20Solutions%20Org-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
-
-<!-- ─────────────────────────────  QUOTE + FOOTER  ───────────────────────────── -->
 
 <p align="center">
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
