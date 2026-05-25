@@ -7,26 +7,25 @@
 <!-- ─────────────────────────────  HEADER  ───────────────────────────── -->
 
 <a href="https://github.com/afinciuc-cmd">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=240&section=header&text=afinciuc-cmd&fontSize=72&fontAlignY=38&fontColor=ffffff&desc=founder%20%E2%80%A2%20transaf%20logistics%20%2B%20tafi%20solutions&descAlignY=60&descSize=18&animation=fadeIn" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=240&section=header&text=Andrian%20Finciuc&fontSize=64&fontAlignY=38&fontColor=ffffff&desc=freight%20operator%20%E2%80%A2%20co-founder%20%40%20tafi%20solutions&descAlignY=60&descSize=18&animation=fadeIn" />
 </a>
 
 <p align="center">
   <a href="https://github.com/afinciuc-cmd">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=00D9FF&center=true&vCenter=true&width=820&lines=I+run+a+freight+company+%E2%80%94+and+the+studio+that+builds+its+software;Logistics+by+day+%E2%80%A2+systems+by+night;Moldova+%E2%86%92+EU+operations;Craft+over+compromise+%F0%9F%9A%9B" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=00D9FF&center=true&vCenter=true&width=820&lines=I+run+a+freight+company+%E2%80%94+and+co-build+the+software+it+runs+on;Logistics+by+day+%E2%80%A2+systems+by+night;Moldova+%F0%9F%87%B2%F0%9F%87%A9+%E2%86%92+EU+operations;Craft+over+compromise+%F0%9F%9A%9B" />
   </a>
 </p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=afinciuc-cmd&label=Profile%20views&color=00d9ff&style=flat-square" />
   <img src="https://img.shields.io/github/followers/afinciuc-cmd?label=Followers&style=flat-square&color=00d9ff" />
-  <img src="https://img.shields.io/github/stars/afinciuc-cmd?label=Stars&style=flat-square&color=00d9ff" />
 </p>
 
 <!-- ─────────────────────────────  INTRO  ───────────────────────────── -->
 
 ## 👋 hey
 
-I'm Adrian — based in Moldova, working across logistics and software. I run two businesses that feed each other: one moves freight, the other builds the systems that make moving freight not feel like 1997.
+I'm **Andrian** — based in Chișinău, Moldova. I sit on both sides of the table: I run a freight company *and* I co-build the systems that make running it not feel like 1997.
 
 <!-- ─────────────────────────────  COMPANIES  ───────────────────────────── -->
 
@@ -48,7 +47,7 @@ I'm Adrian — based in Moldova, working across logistics and software. I run tw
 </table>
 
 <p>
-  → All of our work lives at <a href="https://github.com/Tafi-Solutions"><b>github.com/Tafi-Solutions</b></a>.
+  → Most of our code lives in the org: <a href="https://github.com/Tafi-Solutions"><b>github.com/Tafi-Solutions</b></a>.
 </p>
 
 <!-- ─────────────────────────────  FEATURED WORK  ───────────────────────────── -->
@@ -82,48 +81,58 @@ I'm Adrian — based in Moldova, working across logistics and software. I run tw
   </tr>
 </table>
 
-<sub><em>EU compliance · freight exchange · Moldova B2B intelligence · the driver app that runs in our trucks.</em></sub>
+<sub><em>EU transport compliance · freight exchange marketplace · Moldova B2B intelligence · the driver app that runs in our trucks.</em></sub>
 
 <!-- ─────────────────────────────  STACK  ───────────────────────────── -->
 
 ## 🧰 Stack
 
-<p>
-  <img src="https://skillicons.dev/icons?i=go,ts,dart,swift,flutter,react,nextjs,nodejs,postgres,docker,aws,supabase,tailwind,figma,vscode,github&perline=8" />
-</p>
-
-<p><em>Mostly Go on the backend, Flutter & Swift on mobile, Next.js + TypeScript on the web.</em></p>
-
-<!-- ─────────────────────────────  STATS  ───────────────────────────── -->
-
-## 📊 The numbers
-
-<table align="center" border="0">
+<table>
   <tr>
+    <td><b>Backend</b></td>
     <td>
-      <img height="180" src="https://github-readme-stats.vercel.app/api?username=afinciuc-cmd&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&title_color=00d9ff&icon_color=00d9ff&text_color=c9d1d9&bg_color=0d1117" />
+      <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" />
+      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+      <img src="https://img.shields.io/badge/TimescaleDB-FDB515?style=flat-square&logo=timescale&logoColor=black" />
+      <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" />
+      <img src="https://img.shields.io/badge/gRPC-244c5a?style=flat-square&logo=grpc&logoColor=white" />
+      <img src="https://img.shields.io/badge/WebSocket-010101?style=flat-square&logo=socket.io&logoColor=white" />
     </td>
+  </tr>
+  <tr>
+    <td><b>Mobile</b></td>
     <td>
-      <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=afinciuc-cmd&layout=compact&hide_border=true&title_color=00d9ff&text_color=c9d1d9&bg_color=0d1117&langs_count=8" />
+      <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" />
+      <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" />
+      <img src="https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Web</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+      <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" />
+      <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Infra</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+      <img src="https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white" />
+      <img src="https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=googlecloud&logoColor=white" />
+      <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
+      <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Bots & glue</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white" />
     </td>
   </tr>
 </table>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=afinciuc-cmd&theme=tokyonight&hide_border=true&background=0d1117&stroke=00d9ff&ring=00d9ff&fire=00d9ff&currStreakLabel=00d9ff" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=afinciuc-cmd&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=7" />
-</p>
-
-<!-- ─────────────────────────────  ACTIVITY  ───────────────────────────── -->
-
-## 📈 Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=afinciuc-cmd&bg_color=0d1117&color=00d9ff&line=00d9ff&point=ffffff&area=true&hide_border=true" />
-</p>
 
 <!-- ─────────────────────────────  CONNECT  ───────────────────────────── -->
 
@@ -144,8 +153,10 @@ I'm Adrian — based in Moldova, working across logistics and software. I run tw
   </a>
 </p>
 
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
-</p>
+<br/>
+
+<div align="center">
+<sub>Most of my work lives in the <a href="https://github.com/Tafi-Solutions">Tafi Solutions</a> org. If you're hiring or have a logistics problem worth solving — <a href="mailto:tafisolutions@gmail.com">say hi</a>.</sub>
+</div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer" />
